@@ -4,7 +4,7 @@
 
 ![Ember Orbit, the starter game in this template](.github/screenshot.png)
 
-This is a complete, tiny HTML5 game (*Ember Orbit*: tap to switch orbits, catch the sparks, dodge the rocks) with no build step and no dependencies, set up so that Claude Code, Cursor, Codex or any other coding agent can turn it into *your* game and publish it on [Nimble Fox](https://nimblefox.ai), which hosts it with a play link and a QR code for phones.
+This is a complete HTML5 game, *Ember Orbit* (tap to switch orbits, catch the sparks, dodge the rocks), with no build step and no dependencies: a starting point for whatever you want to build, from an evening's game to a massive one. It's set up so that Claude Code, Cursor, Codex or any other coding agent can turn it into *your* game and publish it on [Nimble Fox](https://nimblefox.ai), which hosts it with a play link and a QR code for phones.
 
 ```bash
 npx nimblefox deploy
