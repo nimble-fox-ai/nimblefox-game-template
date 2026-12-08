@@ -1,0 +1,7 @@
+{
+  "format": 1,
+  "runtime": "html5",
+  "orientation": "both",
+  "title": "Ember Orbit",
+  "description": "Tap to jump between orbits, catch the sparks, dodge the rocks. A starter game from nimblefox-game-template."
+}

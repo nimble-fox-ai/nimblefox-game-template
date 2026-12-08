@@ -1,0 +1,3 @@
+node_modules/
+.nimblefox/*
+!.nimblefox/state.json
